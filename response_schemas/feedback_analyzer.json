@@ -1,0 +1,59 @@
+{
+  "agent_name": "Feedback Analyzer Agent",
+  "agent_id": "69997b46e6cce9ba73b56cf2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "analysis_summary": {"type": "string"},
+      "weak_patterns": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "objection_type": {"type": "string"},
+            "issue": {"type": "string"},
+            "frequency": {"type": "string"},
+            "impact": {"type": "string"}
+          },
+          "required": ["objection_type", "issue", "frequency", "impact"],
+          "additionalProperties": false
+        }
+      },
+      "improved_templates": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "objection_type": {"type": "string"},
+            "template_text": {"type": "string"},
+            "improvement_rationale": {"type": "string"},
+            "expected_impact": {"type": "string"}
+          },
+          "required": ["objection_type", "template_text", "improvement_rationale", "expected_impact"],
+          "additionalProperties": false
+        }
+      },
+      "ranking_adjustments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "adjustment": {"type": "string"},
+            "reason": {"type": "string"}
+          },
+          "required": ["adjustment", "reason"],
+          "additionalProperties": false
+        }
+      },
+      "kb_gap_suggestions": {
+        "type": "array",
+        "items": {"type": "string"}
+      }
+    },
+    "required": ["analysis_summary", "weak_patterns", "improved_templates", "ranking_adjustments", "kb_gap_suggestions"],
+    "additionalProperties": false
+  }
+}

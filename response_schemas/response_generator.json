@@ -1,0 +1,30 @@
+{
+  "agent_name": "Response Generator Agent",
+  "agent_id": "69997b22e6cce9ba73b56ce6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "suggestions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "response_text": {"type": "string"},
+            "relevance_score": {"type": "number"},
+            "objection_type": {"type": "string"},
+            "rationale": {"type": "string"}
+          },
+          "required": ["response_text", "relevance_score", "objection_type", "rationale"],
+          "additionalProperties": false
+        }
+      },
+      "persona_match_quality": {"type": "string"},
+      "kb_coverage": {"type": "string"}
+    },
+    "required": ["suggestions", "persona_match_quality", "kb_coverage"],
+    "additionalProperties": false
+  }
+}

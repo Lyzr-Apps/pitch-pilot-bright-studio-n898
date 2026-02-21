@@ -1,0 +1,44 @@
+{
+  "agent_name": "Call Assist Coordinator",
+  "agent_id": "69997b345dfe8fc2848d4618",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "objection_analysis": {
+        "type": "object",
+        "properties": {
+          "objection_type": {"type": "string"},
+          "confidence_score": {"type": "number"},
+          "intent_signals": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "emotional_tone": {"type": "string"}
+        },
+        "required": ["objection_type", "confidence_score", "intent_signals", "emotional_tone"],
+        "additionalProperties": false
+      },
+      "ranked_suggestions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "response_text": {"type": "string"},
+            "relevance_score": {"type": "number"},
+            "objection_type": {"type": "string"},
+            "rationale": {"type": "string"}
+          },
+          "required": ["response_text", "relevance_score", "objection_type", "rationale"],
+          "additionalProperties": false
+        }
+      },
+      "persona_match_quality": {"type": "string"},
+      "processing_notes": {"type": "string"}
+    },
+    "required": ["objection_analysis", "ranked_suggestions", "persona_match_quality", "processing_notes"],
+    "additionalProperties": false
+  }
+}

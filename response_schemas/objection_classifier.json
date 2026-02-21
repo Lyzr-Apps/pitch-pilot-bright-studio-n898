@@ -1,0 +1,23 @@
+{
+  "agent_name": "Objection Classifier Agent",
+  "agent_id": "69997b22734fd2b9b89941d5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "objection_type": {"type": "string"},
+      "confidence_score": {"type": "number"},
+      "intent_signals": {
+        "type": "array",
+        "items": {"type": "string"}
+      },
+      "emotional_tone": {"type": "string"},
+      "suggested_response_angle": {"type": "string"},
+      "summary": {"type": "string"}
+    },
+    "required": ["objection_type", "confidence_score", "intent_signals", "emotional_tone", "suggested_response_angle", "summary"],
+    "additionalProperties": false
+  }
+}

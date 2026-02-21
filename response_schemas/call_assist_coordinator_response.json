@@ -1,0 +1,48 @@
+{
+  "agent_name": "Call Assist Coordinator",
+  "agent_id": "69997b345dfe8fc2848d4618",
+  "description": "Coordinates objection classification and response generation, aggregates ranked suggestions for the user",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "objection_analysis": {
+      "objection_type": "string",
+      "confidence_score": "number",
+      "intent_signals": [
+        "string"
+      ],
+      "emotional_tone": "string"
+    },
+    "ranked_suggestions": [
+      {
+        "response_text": "string",
+        "relevance_score": "number",
+        "objection_type": "string",
+        "rationale": "string"
+      }
+    ],
+    "persona_match_quality": "string",
+    "processing_notes": "string"
+  },
+  "example_response": {
+    "objection_analysis": {
+      "objection_type": "sample string",
+      "confidence_score": 0,
+      "intent_signals": [
+        "sample string"
+      ],
+      "emotional_tone": "sample string"
+    },
+    "ranked_suggestions": [
+      {
+        "response_text": "sample string",
+        "relevance_score": 0,
+        "objection_type": "sample string",
+        "rationale": "sample string"
+      }
+    ],
+    "persona_match_quality": "sample string",
+    "processing_notes": "sample string"
+  }
+}

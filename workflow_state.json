@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "call_assist_coordinator": {
+      "agent_id": "69997b345dfe8fc2848d4618",
+      "type": "manager"
+    },
+    "objection_classifier": {
+      "agent_id": "69997b22734fd2b9b89941d5",
+      "type": "sub-agent"
+    },
+    "response_generator": {
+      "agent_id": "69997b22e6cce9ba73b56ce6",
+      "type": "sub-agent",
+      "rag_id": "69997b05e12ce168202ff4de",
+      "rag_name": "salesedgeproductkbgkph"
+    },
+    "feedback_analyzer": {
+      "agent_id": "69997b46e6cce9ba73b56cf2",
+      "type": "independent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69997b05e12ce168202ff4de",
+    "rag_name": "salesedgeproductkbgkph"
+  }
+}

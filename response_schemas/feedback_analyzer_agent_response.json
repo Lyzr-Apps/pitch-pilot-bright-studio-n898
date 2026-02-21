@@ -1,0 +1,64 @@
+{
+  "agent_name": "Feedback Analyzer Agent",
+  "agent_id": "69997b46e6cce9ba73b56cf2",
+  "description": "Analyzes accumulated helpful/unhelpful ratings across sessions, identifies weak response patterns, and generates improved response templates",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_summary": "string",
+    "weak_patterns": [
+      {
+        "objection_type": "string",
+        "issue": "string",
+        "frequency": "string",
+        "impact": "string"
+      }
+    ],
+    "improved_templates": [
+      {
+        "objection_type": "string",
+        "template_text": "string",
+        "improvement_rationale": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "ranking_adjustments": [
+      {
+        "adjustment": "string",
+        "reason": "string"
+      }
+    ],
+    "kb_gap_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "analysis_summary": "sample string",
+    "weak_patterns": [
+      {
+        "objection_type": "sample string",
+        "issue": "sample string",
+        "frequency": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "improved_templates": [
+      {
+        "objection_type": "sample string",
+        "template_text": "sample string",
+        "improvement_rationale": "sample string",
+        "expected_impact": "sample string"
+      }
+    ],
+    "ranking_adjustments": [
+      {
+        "adjustment": "sample string",
+        "reason": "sample string"
+      }
+    ],
+    "kb_gap_suggestions": [
+      "sample string"
+    ]
+  }
+}
